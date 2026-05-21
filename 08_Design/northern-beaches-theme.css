@@ -1,0 +1,74 @@
+/* Northern Beaches — theme tokens (approximation)
+   Place in project and import into global stylesheet. */
+:root{
+  /* Colors */
+  --nbc-primary: #C7D600; /* theme green (Create account) */
+  --nbc-primary-strong: #A6C200;
+  --nbc-primary-light: #D9E84A;
+  --nbc-secondary: #9AAE21; /* greenish secondary matching NBC palette */
+  --nbc-accent: #FF2E8D; /* Watercraft-style pink for CTAs/buttons */
+  --nbc-sand: #F6F3EE;
+  --nbc-surface: #FFFFFF;
+  --nbc-text: #0F2540;
+  --nbc-text-muted: #6B7280;
+  --nbc-border: #E6E9EB;
+  --nbc-shadow: 0 4px 12px rgba(15,37,64,0.06);
+
+  /* Typography */
+  --nbc-font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --nbc-font-size-base: 16px;
+  --nbc-radius: 6px;
+}
+
+/* Basic utilities */
+body{
+  font-family: var(--nbc-font-family);
+  font-size: var(--nbc-font-size-base);
+  color: var(--nbc-text);
+  background-color: var(--nbc-sand);
+}
+
+.btn-primary{
+  background-color:var(--nbc-primary);
+  color: #0F2540; /* dark text on light green */
+  box-shadow: var(--nbc-shadow);
+}
+.btn-primary:hover{background-color:var(--nbc-primary-strong)}
+.btn-secondary{
+  background-color:transparent;
+  border:1px solid var(--nbc-primary);
+  color:var(--nbc-primary);
+}
+
+/* Watercraft-style attention CTA (pink) */
+.btn-watercraft{
+  display:inline-block;
+  padding: 10px 18px;
+  border-radius: 14px;
+  font-weight:700;
+  color:#fff;
+  background: linear-gradient(180deg,var(--nbc-accent),#ff66b2);
+  box-shadow: 0 10px 24px rgba(255,46,141,0.18);
+  border:none;
+}
+.btn-watercraft:hover{transform:translateY(-1px)}
+
+.card{
+  background:var(--nbc-surface);
+  border:1px solid var(--nbc-border);
+  border-radius:var(--nbc-radius);
+  box-shadow: var(--nbc-shadow);
+  padding:16px;
+}
+
+.header-hero{
+  background-size:cover;
+  background-position:center;
+  color: #fff;
+}
+
+.footer{
+  background:#0f233a;
+  color:#fff;
+  padding:32px 16px;
+}
